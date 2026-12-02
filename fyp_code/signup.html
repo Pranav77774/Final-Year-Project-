@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Create your Saathi account.">
+  <title>Sign Up | Saathi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/auth.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body class="auth-page signup-page">
+  <header class="auth-header">
+    <a class="auth-brand" href="index.html" aria-label="Saathi home">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.5 10.5 12 3.8l8.5 6.7v9a1.5 1.5 0 0 1-1.5 1.5h-14a1.5 1.5 0 0 1-1.5-1.5z"/><path d="M9 21v-7h6v7M8 10.5h.01M16 10.5h.01"/></svg></span>
+      <span>Saathi</span>
+    </a>
+    <nav class="auth-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact Us</a>
+    </nav>
+    <div class="auth-nav-actions">
+      <a class="auth-nav-login" href="login.html">Log In</a>
+      <a class="auth-nav-signup current" href="signup.html" aria-current="page">Sign Up</a>
+    </div>
+  </header>
+
+  <main class="auth-main signup-main">
+    <section class="auth-card signup-card" aria-labelledby="signup-heading">
+      <h1 id="signup-heading">Create your account</h1>
+      <form id="signupForm" novalidate>
+        <div class="auth-field">
+          <label for="fullName">Your full name</label>
+          <input id="fullName" name="fullName" type="text" autocomplete="name" placeholder="e.g. Sita Devi Sharma" required>
+          <small class="auth-error"></small>
+        </div>
+        <div class="auth-field">
+          <label for="signupEmail">Email address</label>
+          <input id="signupEmail" name="email" type="email" autocomplete="email" placeholder="e.g. sita@email.com" required>
+          <small class="auth-error"></small>
+        </div>
+        <div class="auth-field">
+          <label for="mobileNumber">Mobile number</label>
+          <input id="mobileNumber" name="mobile" type="tel" autocomplete="tel" placeholder="98XXXXXXXXX" required>
+          <small class="auth-hint">We use this to send SMS reminders.</small>
+          <small class="auth-error"></small>
+        </div>
+        <div class="auth-field">
+          <label for="signupPassword">Choose a password</label>
+          <div class="password-wrap">
+            <input id="signupPassword" name="password" type="password" autocomplete="new-password" placeholder="At least 8 characters" required minlength="8">
+            <button class="password-toggle" type="button" aria-label="Show password" aria-pressed="false" data-password-toggle="signupPassword">◉</button>
+          </div>
+          <small class="auth-error"></small>
+        </div>
+        <div class="auth-field">
+          <label for="confirmPassword">Type the password again</label>
+          <div class="password-wrap">
+            <input id="confirmPassword" name="confirmPassword" type="password" autocomplete="new-password" placeholder="Same password" required>
+            <button class="password-toggle" type="button" aria-label="Show password" aria-pressed="false" data-password-toggle="confirmPassword">◉</button>
+          </div>
+          <small class="auth-error"></small>
+        </div>
+
+        <div class="family-section">
+          <h2>Who should we tell if you miss something?</h2>
+          <p>Optional. A son, daughter or friend gets an SMS or email if you miss a medicine or run low.</p>
+        </div>
+        <div class="auth-field">
+          <label for="familyName">Family member's name</label>
+          <input id="familyName" name="familyName" type="text" placeholder="e.g. Ramesh Sharma">
+          <small class="auth-error"></small>
+        </div>
+        <div class="auth-field">
+          <label for="familyContact">Their mobile number or email</label>
+          <input id="familyContact" name="familyContact" type="text" placeholder="e.g. 98XXXXXXXXX">
+          <small class="auth-error"></small>
+        </div>
+        <button class="auth-submit" type="submit">Create My Account</button>
+        <p class="auth-feedback" id="signupFeedback" role="status" aria-live="polite"></p>
+      </form>
+      <p class="auth-bottom-link">Already have an account? <a href="login.html">Log in</a></p>
+    </section>
+  </main>
+</body>
+</html>

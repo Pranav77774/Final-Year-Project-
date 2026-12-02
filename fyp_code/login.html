@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Log in to your Saathi account.">
+  <title>Log In | Saathi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/auth.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body class="auth-page">
+  <header class="auth-header">
+    <a class="auth-brand" href="index.html" aria-label="Saathi home">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.5 10.5 12 3.8l8.5 6.7v9a1.5 1.5 0 0 1-1.5 1.5h-14a1.5 1.5 0 0 1-1.5-1.5z"/><path d="M9 21v-7h6v7M8 10.5h.01M16 10.5h.01"/></svg></span>
+      <span>Saathi</span>
+    </a>
+    <nav class="auth-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact Us</a>
+    </nav>
+    <div class="auth-nav-actions">
+      <a class="auth-nav-login current" href="login.html" aria-current="page">Log In</a>
+      <a class="auth-nav-signup" href="signup.html">Sign Up</a>
+    </div>
+  </header>
+
+  <main class="auth-main">
+    <section class="auth-card login-card" aria-labelledby="login-heading">
+      <h1 id="login-heading">Welcome back</h1>
+      <form id="loginForm" novalidate>
+        <div class="auth-field">
+          <label for="loginIdentity">Email or mobile number</label>
+          <input id="loginIdentity" name="identity" type="text" autocomplete="username" placeholder="e.g. sita@email.com" required>
+          <small class="auth-error"></small>
+        </div>
+        <div class="auth-field">
+          <label for="loginPassword">Password</label>
+          <div class="password-wrap">
+            <input id="loginPassword" name="password" type="password" autocomplete="current-password" placeholder="Enter your password" required>
+            <button class="password-toggle" type="button" aria-label="Show password" aria-pressed="false" data-password-toggle="loginPassword">◉</button>
+          </div>
+          <small class="auth-error"></small>
+        </div>
+        <a class="forgot-link" href="#" id="forgotPassword">Forgot your password?</a>
+        <button class="auth-submit" type="submit">Log In</button>
+        <p class="auth-feedback" id="loginFeedback" role="status" aria-live="polite"></p>
+      </form>
+      <div class="auth-divider"></div>
+      <p class="auth-switch-label">New to Saathi?</p>
+      <a class="auth-secondary" href="signup.html">Create a new account</a>
+    </section>
+  </main>
+</body>
+</html>
