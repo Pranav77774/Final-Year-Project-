@@ -121,3 +121,24 @@
   #loginForm,#signupForm { grid-template-columns:1fr; }
   #loginForm > *,#signupForm > * { grid-column:1 !important; }
 }
+
+/* Compact authentication header and rounded controls */
+.auth-header { width: min(1160px, calc(100% - 64px)); height: 84px; }
+.auth-brand { gap: 0; }
+.auth-nav { gap: 25px; }
+.auth-nav a { font-size: 14px; }
+.auth-nav-login, .auth-nav-signup { min-width: 88px; height: 42px; border-radius: 999px; font-size: 14px; }
+.auth-card { border-radius: 18px; }
+.auth-field input { border-radius: 12px; }
+.auth-submit, .auth-secondary { border-radius: 999px; }
+@media (max-width:1100px) {
+  .auth-header { width: calc(100% - 48px); }
+  .auth-nav { gap: 16px; }
+  .auth-nav a { font-size: 13px; }
+  .auth-nav-actions { gap: 10px; }
+}
+@media (max-width:700px) {
+  .auth-header { width: calc(100% - 40px); height: 76px; }
+  .auth-nav-actions { gap: 8px; }
+  .auth-nav-login, .auth-nav-signup { min-width: 72px; height: 38px; font-size: 12px; }
+}

@@ -23,7 +23,7 @@ export default function Login() {
   }
   return (
     <div className="auth-page">
-      <Header auth activePage="login" />
+      <Header />
       <main className="auth-main">
         <section
           className="auth-card login-card"

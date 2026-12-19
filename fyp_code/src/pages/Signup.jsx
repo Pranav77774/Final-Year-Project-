@@ -73,7 +73,7 @@ export default function Signup() {
 
   return (
     <div className="auth-page signup-page">
-      <Header auth activePage="signup" />
+      <Header />
       <main className="auth-main signup-main">
         <section
           className="auth-card signup-card"
